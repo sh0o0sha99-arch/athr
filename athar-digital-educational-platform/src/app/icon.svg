@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="7" y1="4" x2="57" y2="61" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6f0fa"/>
+      <stop offset=".58" stop-color="#ded3ec"/>
+      <stop offset="1" stop-color="#cbb7cf"/>
+    </linearGradient>
+    <linearGradient id="pages" x1="12" y1="28" x2="53" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffafb"/>
+      <stop offset=".5" stop-color="#eee7f5"/>
+      <stop offset="1" stop-color="#d9cde7"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="11" y1="44" x2="53" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b597b0"/>
+      <stop offset="1" stop-color="#765a73"/>
+    </linearGradient>
+    <radialGradient id="bulb" cx="27" cy="14" r="19" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffde9"/>
+      <stop offset=".72" stop-color="#f5df9a"/>
+      <stop offset="1" stop-color="#ddb967"/>
+    </radialGradient>
+    <radialGradient id="shine" cx="19" cy="10" r="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="19" fill="url(#bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="19" fill="url(#shine)"/>
+  <!-- نجوم ناعمة -->
+  <path d="M12 15l1 2.6 2.6 1-2.6 1-1 2.6-1-2.6-2.6-1 2.6-1z" fill="#957f89"/>
+  <path d="M52 23l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" fill="#a98ca5"/>
+  <!-- كتاب طيني مفتوح -->
+  <path d="M10 32c8-4 16-3 22 1v20c-7-4-15-5-22-1z" fill="url(#pages)" stroke="#fffafb" stroke-width="1"/>
+  <path d="M54 32c-8-4-16-3-22 1v20c7-4 15-5 22-1z" fill="url(#pages)" stroke="#fffafb" stroke-width="1"/>
+  <path d="M10 51c8-4 16-3 22 1v5c-7-4-15-5-22-1z" fill="url(#cover)"/>
+  <path d="M54 51c-8-4-16-3-22 1v5c7-4 15-5 22-1z" fill="url(#cover)"/>
+  <path d="M14 38c4-2 8-2 12-.5M14 43c4-2 8-2 12-.5M50 38c-4-2-8-2-12-.5M50 43c-4-2-8-2-12-.5" fill="none" stroke="#b597b0" stroke-opacity=".65" stroke-width="1" stroke-linecap="round"/>
+  <path d="M32 32v21" fill="none" stroke="#a98ca5" stroke-opacity=".65" stroke-width="1.2"/>
+  <!-- مصباح مضيء يرمز للتعلم والإبداع -->
+  <path d="M32 7c-7 0-11.5 5-11.5 11 0 4.7 2.8 7 4.8 10 .9 1.4 1.4 3.3 1.5 5.2h10.4c.1-1.9.6-3.8 1.5-5.2 2-3 4.8-5.3 4.8-10C43.5 12 39 7 32 7z" fill="url(#bulb)" stroke="#fff5d1" stroke-width="1.2"/>
+  <path d="M27.5 35.5h9M28.5 38.5h7M29.5 41.5h5" fill="none" stroke="#957f89" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M32 3.5v2M17 10l2 1.5M47 10l-2 1.5M14 25h2M48 25h2" fill="none" stroke="#fff3c8" stroke-width="1.4" stroke-linecap="round"/>
+</svg>
